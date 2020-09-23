@@ -1,3 +1,4 @@
 Certain aspects of the project are managed through documents shared online. This may include specifications for upcoming releases, notes and other documents, which are accessible by any one. The purpose of this page, is to provide an overview of all documents that are shared publicly:
 
 - [Key Mappings](https://docs.google.com/spreadsheets/d/1VPQTYbJqPITDeBr0M5-fUwX6cvYu9hFFXQVaXtD9sN0/edit?usp=sharing): A spreadsheet, mapping key codes to their system specific counter parts. The data provided here is used by the [keymap_gen.py](https://github.com/HiImJulien/fundament/blob/development/tools/keymap_gen.py)-script, to generate the mapping files.
+- [Attachment Format Mappings](https://docs.google.com/spreadsheets/d/12UxhEfM0RnBizloGAEQBaARs65lrLK16Lx5pE3CVH3U/edit?usp=sharing): A spreadsheet, mapping various texture formats to their counter parts in specific APIs (i.e. Vulkan, Metal, D3D12).
